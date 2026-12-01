@@ -23,7 +23,7 @@ function modifyBoth(x, y) {
   return [x, y];
 }
 
-// Reassign both variables at once using array destructuring
+
 [a, b] = modifyBoth(a, b);
 
 console.log(a); // 6
@@ -36,22 +36,18 @@ function Student(name, age, major, gpa) {
   this.major = major;
   this.gpa = gpa;
   
-  // Optional method inside the constructor
+
   this.introduce = function() {
     return `Hi, I'm ${this.name} and I'm studying ${this.major}.`;
   };
 }
-
-// TODO: Create several student instances
 const student1 = new Student("Alice Johnson", 20, "Computer Science", 3.8);
 const student2 = new Student("Marcus Vance", 22, "Mechanical Engineering", 3.5);
 const student3 = new Student("Elena Gomez", 19, "Biology", 3.9);
 
-// Example usage of the instances
 console.log(student1.introduce());
 
 
-// TODO: Create an object literal with nested properties
 const universityDepartment = {
   departmentName: "School of Engineering and Applied Sciences",
   building: "Tech Hall",
