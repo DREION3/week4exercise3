@@ -1,15 +1,5 @@
 // TODO: Create a global variable called globalCount 
-
-function myFunction() {
-
-    // Considered global
-    globalCount = 'Count';
-    console.log( globalCount );
-}
-
-myFunction();
-
-console.log( globalCount );
+var globalCount ="Count"
 
 
 // TODO: Create a function that demonstrates local scope 
